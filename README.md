@@ -11,6 +11,8 @@ Router with AWS customer gateways and VPN connections.
 > production resource IDs to source control.
 
 ## Architecture
+<img width="300" height="106" alt="build-ha-vpn-connections-google-cloud-aws" src="https://github.com/user-attachments/assets/851e67e4-d60e-4d3b-9035-2595044277c1" />
+
 
 | Component | Example value |
 |---|---|
@@ -582,3 +584,5 @@ associated VPC.
 - Review firewall rules, security groups, route tables, and network ACLs before
   exposing the VPN to production workloads.
 
+## Link to Medium article
+https://medium.com/@khalid.mtwaly/building-a-highly-available-site-to-site-vpn-between-google-cloud-and-aws-using-ha-vpn-and-bgp-4fd35c16ca65
