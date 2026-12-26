@@ -515,6 +515,21 @@ ssh -i "$EIC_KEY" \
 ```
 <img width="963" height="617" alt="AWS" src="https://github.com/user-attachments/assets/734e6b39-5d92-4e78-af4d-0b81231a2f1f" />
 
+## Troubleshooting
+
+| Symptom | Check |
+|---|---|
+| Tunnel is down | Outside IP addresses, IKEv2 settings, and pre-shared keys |
+| BGP peer is down | Inside CIDRs, interface IP addresses, peer ASN, and tunnel assignment |
+| Routes are missing | Route propagation, Cloud Router advertisements, and AWS route tables |
+| Ping fails | Firewall rules, AWS security groups, network ACLs, and route tables |
+
+Verify that tunnel inside CIDRs are unique and do not overlap GCP or AWS
+private network ranges. A tunnel with an overlapping CIDR is not a valid VPN
+configuration.
+
+## Cleanup
+
 Delete the temporary test resources after validation:
 
 ```bash
@@ -537,21 +552,6 @@ aws ec2 delete-security-group \
 rm "$EIC_KEY" "$EIC_KEY.pub"
 rmdir "$EIC_KEY_DIR"
 ```
-
-## Troubleshooting
-
-| Symptom | Check |
-|---|---|
-| Tunnel is down | Outside IP addresses, IKEv2 settings, and pre-shared keys |
-| BGP peer is down | Inside CIDRs, interface IP addresses, peer ASN, and tunnel assignment |
-| Routes are missing | Route propagation, Cloud Router advertisements, and AWS route tables |
-| Ping fails | Firewall rules, AWS security groups, network ACLs, and route tables |
-
-Verify that tunnel inside CIDRs are unique and do not overlap GCP or AWS
-private network ranges. A tunnel with an overlapping CIDR is not a valid VPN
-configuration.
-
-## Cleanup
 
 Delete GCP resources first, then AWS resources:
 
