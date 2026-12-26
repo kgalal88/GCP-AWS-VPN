@@ -471,6 +471,7 @@ gcloud compute ssh gcp-vpn-test-vm \
   --tunnel-through-iap \
   --command="ping -c 4 $AWS_EC2_IP"
 ```
+<img width="956" height="539" alt="GCP" src="https://github.com/user-attachments/assets/39974d02-3286-4f93-8ba3-9cd55172c5e1" />
 
 #### AWS → GCP
 
@@ -512,6 +513,7 @@ ssh -i "$EIC_KEY" \
   "ec2-user@$AWS_PUBLIC_IP" \
   "ping -c 4 $GCP_VM_IP"
 ```
+<img width="963" height="617" alt="AWS" src="https://github.com/user-attachments/assets/734e6b39-5d92-4e78-af4d-0b81231a2f1f" />
 
 Delete the temporary test resources after validation:
 
