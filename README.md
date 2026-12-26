@@ -11,7 +11,7 @@ Router with AWS customer gateways and VPN connections.
 > production resource IDs to source control.
 
 ## Architecture
-<img width="1193" height="378" alt="image" src="https://github.com/user-attachments/assets/1d3340d7-d934-4d4e-92da-614cc52755ab" />
+<img width="1493" height="640" alt="build-ha-vpn-connections-google-cloud-aws" src="https://github.com/user-attachments/assets/e0bd4d10-73df-4c06-997e-6df73a5624ba" />
 
 | Component | Example value |
 |---|---|
